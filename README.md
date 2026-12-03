@@ -1,6 +1,6 @@
 # Robotics x AI x Reef Ecology
 
-One-page website for the Robotics x AI x Reef Ecology workshop at Reef Futures 2026: Sunday 6 Dec 2026, 1:30 to 4:00 PM local time (UTC-5), Foyer room, Iberostar Playa Paraiso, Riviera Maya, Mexico.
+One-page website for the Robotics x AI x Reef Ecology workshop at Reef Futures 2026: Sunday 6 Dec 2026, 1:30 to 4:00 PM local time (UTC-5), Foyer 3, Iberostar Playa Paraiso, Riviera Maya, Mexico.
 
 The site is plain HTML and CSS with no build step, no framework, and no tracking.
 
@@ -8,19 +8,24 @@ The site is plain HTML and CSS with no build step, no framework, and no tracking
 
 - `index.html`: the whole page. Each speaker and each lab is one marked block.
 - `styles.css`: colors, type (Arial), and layout.
-- `assets/img/`: speaker headshots, 480 by 480 pixels.
-- `assets/logos/`: Reef Futures, WHOI, UVI, and VICAR logos; `assets/logos/labs/` holds lab logos.
+- `assets/img/`: speaker headshots, 360 by 480 pixels (3:4 portrait); `assets/img/hero/` holds the three header photos, 1920 by 1080 pixels.
+- `assets/logos/`: Reef Futures, WHOI, VICAR, and CMES logos.
 - `RF26_Robotics-AI-Reef-Ecology_template.pptx`: the matching slide template (16:9, Arial, same colors).
 
 ## Add a speaker's photo, title, and bio
 
-1. Save the headshot as a square JPEG in `assets/img/`, named like `girdhar-yogi.jpg`.
+1. Save the headshot as a 3:4 portrait JPEG (360 by 480 pixels) in `assets/img/`, named like `girdhar-yogi.jpg`, with the whole head in frame.
 2. In `index.html`, find the block that starts with `<!-- Speaker: Yogi Girdhar`.
-3. Replace that block with a copy of a full block (for example, Matt Davies's) and paste in the photo file name, the talk title, and the bio exactly as the speaker sent them.
+3. Replace that block with a copy of a full block (for example, Matt Davies's) and paste in the photo file name, the lab link, the talk title, and the bio exactly as the speaker sent them. Bios stay folded behind the Read bio button.
+4. A new speaker also needs a line in the Speakers menu at the top of `index.html`, linking to the block's `id`.
 
-## Add a lab logo or link
+## Add the stay-in-touch form
 
-In `index.html`, the "Labs and programs" section has one tile per lab. To add a logo, save it in `assets/logos/labs/` and replace that tile's `<span class="lab-mark">` line with an `<img class="lab-logo" ...>` line, as in the VICAR Lab tile. To add a lab, copy a tile and change the link and names.
+In `index.html`, the "Stay in touch" section holds a comment that starts with `<!-- Stay-in-touch form`. Replace that comment with the button line it shows, with the Google Form link pasted in.
+
+## Change the header photos
+
+Put a 1920 by 1080 JPEG in `assets/img/hero/`, point one of the three `<img class="slide">` lines at it, and update the matching photo credit line.
 
 ## Publish or update on GitHub Pages
 
