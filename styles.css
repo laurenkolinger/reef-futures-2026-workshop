@@ -198,30 +198,46 @@ h2::after {
 .lead { font-size: 19px; max-width: 780px; }
 .about p { max-width: 780px; }
 
-/* Schedule */
-.schedule {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  max-width: 780px;
-}
-.schedule li {
+/* Schedule as a timeline */
+.schedule { margin: 0; padding: 0; list-style: none; max-width: 780px; }
+.schedule > li {
+  position: relative;
   display: grid;
-  grid-template-columns: 150px 1fr;
-  gap: 16px;
-  padding: 16px 0;
-  border-bottom: 1px solid var(--line);
+  grid-template-columns: 76px 1fr;
+  column-gap: 48px;
+  padding: 0 0 16px;
 }
-.schedule li:last-child { border-bottom: 0; }
-.schedule .when {
-  color: var(--ocean);
-  font-weight: bold;
-  font-size: 15px;
-  letter-spacing: 0.02em;
+.schedule > li::before {
+  content: "";
+  position: absolute;
+  left: 93px;
+  top: 6px;
+  z-index: 1;
+  width: 14px;
+  height: 14px;
+  box-sizing: border-box;
+  border: 2px solid var(--ocean);
+  border-radius: 50%;
+  background: var(--white);
 }
-.schedule .what { font-weight: bold; color: var(--navy); }
-.schedule .who { display: block; color: var(--muted); font-size: 15px; }
-.schedule .break .what { color: var(--muted); font-weight: normal; }
+.schedule > li::after {
+  content: "";
+  position: absolute;
+  left: 99px;
+  top: 13px;
+  bottom: -13px;
+  width: 2px;
+  background: var(--ocean);
+}
+.schedule > li:last-child { padding-bottom: 0; }
+.schedule > li:last-child::after { display: none; }
+.schedule .when { color: var(--ocean); font-size: 15px; font-weight: bold; line-height: 26px; text-align: right; }
+.schedule .what { color: var(--navy); font-size: 18px; font-weight: bold; line-height: 26px; }
+.schedule .talks { margin: 4px 0 0; padding: 0; list-style: none; }
+.schedule .talks li { display: grid; grid-template-columns: 50px 1fr; padding: 3px 0 3px 22px; font-size: 16px; line-height: 22px; }
+.schedule .talks .t { color: var(--ocean); font-size: 14px; font-weight: bold; }
+.schedule .talks a { color: var(--navy); text-decoration: none; border-bottom: 1px solid transparent; }
+.schedule .talks a:hover { color: var(--ocean); border-bottom-color: var(--ocean); }
 .note { margin-top: 20px; color: var(--muted); font-size: 15px; }
 
 /* Speakers */
@@ -314,7 +330,6 @@ footer .logos .logo-vicar { height: 66px; }
   .logos .logo-uvi { height: 20px; }
   .logos .logo-vicar { height: 62px; }
   section { padding: 48px 0; }
-  .schedule li { grid-template-columns: 1fr; gap: 2px; }
   .speaker { grid-template-columns: 1fr; gap: 16px; padding: 20px; }
   .speaker img, .speaker .monogram { width: 135px; height: 180px; }
   .speaker--pending { grid-template-columns: 72px 1fr; gap: 16px; }
@@ -489,14 +504,13 @@ footer .logos .logo-cmes { height: 62px; }
 .button { display: inline-block; padding: 12px 24px; border-radius: 999px; background: var(--orange); color: var(--white); font-weight: bold; text-decoration: none; }
 .button:hover { background: var(--navy); color: var(--white); }
 
-/* Speaker names in the schedule link to their cards */
-.schedule a.what { color: var(--navy); text-decoration: none; }
-.schedule a.what:hover { color: var(--ocean); text-decoration: underline; }
-.schedule .talk-row .what { display: inline; }
+@media (max-width: 760px) {
+  .schedule > li { grid-template-columns: 64px 1fr; column-gap: 36px; }
+  .schedule > li::before { left: 75px; }
+  .schedule > li::after { left: 81px; }
+  .schedule .what { font-size: 17px; }
+  .schedule .talks li { grid-template-columns: 46px 1fr; padding-left: 0; }
+}
 
-/* Talks nested under each talks block in the schedule */
-.schedule .talks { margin: 8px 0 0; padding: 0; list-style: none; }
-.schedule .talks li { display: block; padding: 2px 0; border-bottom: 0; font-size: 15px; }
-.schedule .talks .t { display: inline-block; width: 48px; color: var(--ocean); font-size: 14px; font-weight: bold; }
-.schedule .talks a { color: var(--navy); text-decoration: none; }
-.schedule .talks a:hover { color: var(--ocean); text-decoration: underline; }
+/* Note above the schedule */
+.sched-note { margin: -6px 0 22px; color: var(--muted); font-size: 15px; font-style: italic; }
