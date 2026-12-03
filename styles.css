@@ -488,3 +488,8 @@ footer .logos .logo-cmes { height: 62px; }
 /* Button for the stay-in-touch form link */
 .button { display: inline-block; padding: 12px 24px; border-radius: 999px; background: var(--orange); color: var(--white); font-weight: bold; text-decoration: none; }
 .button:hover { background: var(--navy); color: var(--white); }
+
+/* Speaker names in the schedule link to their cards */
+.schedule a.what { color: var(--navy); text-decoration: none; }
+.schedule a.what:hover { color: var(--ocean); text-decoration: underline; }
+.schedule .talk-row .what { display: inline; }
