@@ -172,8 +172,8 @@ h2::after {
 .speaker img,
 .speaker .monogram {
   width: 150px;
-  height: 150px;
-  border-radius: 50%;
+  height: 200px;
+  border-radius: 10px;
   object-fit: cover;
 }
 .speaker .monogram {
@@ -207,7 +207,7 @@ h2::after {
 .bio { margin: 14px 0 0; font-size: 16px; }
 
 .speaker--pending { grid-template-columns: 96px 1fr; align-items: center; padding: 20px 26px; border-top-color: var(--sky); }
-.speaker--pending .monogram { width: 96px; height: 96px; font-size: 28px; }
+.speaker--pending .monogram { width: 96px; height: 96px; font-size: 28px; border-radius: 50%; }
 
 /* Organizers */
 .organizers {
@@ -249,9 +249,9 @@ footer .logos .logo-vicar { height: 66px; }
   section { padding: 48px 0; }
   .schedule li { grid-template-columns: 1fr; gap: 2px; }
   .speaker { grid-template-columns: 1fr; gap: 16px; padding: 20px; }
-  .speaker img, .speaker .monogram { width: 120px; height: 120px; }
+  .speaker img, .speaker .monogram { width: 135px; height: 180px; }
   .speaker--pending { grid-template-columns: 72px 1fr; gap: 16px; }
-  .speaker--pending .monogram { width: 72px; height: 72px; font-size: 22px; }
+  .speaker--pending .monogram { width: 72px; height: 72px; font-size: 22px; border-radius: 50%; }
   .organizers { grid-template-columns: 1fr 1fr; }
 }
 
@@ -313,3 +313,32 @@ footer .logos .logo-vicar { height: 66px; }
 .details span { display: block; }
 .details span + span { color: #cfe3f1; }
 @media (max-width: 760px) { .details { font-size: 17px; } }
+
+/* Talk label */
+.talk-label {
+  margin: 14px 0 4px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.talk-label + .talk { margin-top: 0; }
+
+/* Robot photos */
+.robots { padding: 0 0 64px; border-top: 0; }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.gallery figure { margin: 0; }
+.gallery img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; }
+.gallery figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.4; }
+@media (max-width: 760px) {
+  .robots { padding-bottom: 48px; }
+  .gallery { grid-template-columns: 1fr; }
+}
