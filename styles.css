@@ -493,3 +493,10 @@ footer .logos .logo-cmes { height: 62px; }
 .schedule a.what { color: var(--navy); text-decoration: none; }
 .schedule a.what:hover { color: var(--ocean); text-decoration: underline; }
 .schedule .talk-row .what { display: inline; }
+
+/* Talks nested under each talks block in the schedule */
+.schedule .talks { margin: 8px 0 0; padding: 0; list-style: none; }
+.schedule .talks li { display: block; padding: 2px 0; border-bottom: 0; font-size: 15px; }
+.schedule .talks .t { display: inline-block; width: 48px; color: var(--ocean); font-size: 14px; font-weight: bold; }
+.schedule .talks a { color: var(--navy); text-decoration: none; }
+.schedule .talks a:hover { color: var(--ocean); text-decoration: underline; }
