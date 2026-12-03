@@ -444,7 +444,7 @@ footer .logos .logo-vicar { height: 66px; }
 /* About */
 .about-lead { max-width: 840px; margin: 0 0 18px; color: var(--navy); font-size: clamp(22px, 2.7vw, 29px); font-weight: bold; line-height: 1.32; }
 .about-body { max-width: 780px; margin: 0 0 18px; font-size: 19px; }
-.pill { display: inline-block; margin: 0; padding: 7px 18px; border-radius: 999px; background: var(--orange); color: var(--white); font-size: 15px; font-weight: bold; }
+.pill { display: inline-block; margin: 0; padding: 8px 16px; border-left: 4px solid var(--orange); background: var(--mist); color: var(--navy); font-size: 16px; font-weight: bold; }
 
 /* Speakers and organizers */
 .group { margin: 0 0 16px; color: var(--ocean); font-size: 21px; }
