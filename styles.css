@@ -307,3 +307,9 @@ footer .logos .logo-vicar { height: 66px; }
 @media (max-width: 420px) {
   .labs { grid-template-columns: 1fr; }
 }
+
+/* Date, time, and place */
+.details { margin: 0 0 36px; font-size: 19px; line-height: 1.55; color: var(--white); }
+.details span { display: block; }
+.details span + span { color: #cfe3f1; }
+@media (max-width: 760px) { .details { font-size: 17px; } }
