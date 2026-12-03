@@ -81,7 +81,8 @@ a:hover { color: var(--navy); }
   padding-top: 20px;
   padding-bottom: 36px;
 }
-.hero-text { margin-top: auto; max-width: 780px; }
+.hero-text { margin-top: auto; }
+.hero-text > :not(h1) { max-width: 780px; }
 .hero h1, .hero .subtitle, .hero .details { text-shadow: 0 1px 12px rgba(3, 37, 58, 0.55); }
 .credits {
   position: relative;
@@ -129,9 +130,10 @@ a:hover { color: var(--navy); }
 
 h1 {
   margin: 0;
-  font-size: clamp(36px, 6.4vw, 64px);
+  font-size: clamp(18px, calc((100vw - 72px) / 14), 64px);
   line-height: 1.05;
   letter-spacing: -0.01em;
+  white-space: nowrap;
 }
 h1 .x { color: var(--sky); font-weight: normal; }
 
