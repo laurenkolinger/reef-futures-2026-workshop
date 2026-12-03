@@ -484,3 +484,7 @@ footer .logos .logo-cmes { height: 62px; }
   .logos .logo-cmes { height: 56px; }
   .about-body { font-size: 17px; }
 }
+
+/* Button for the stay-in-touch form link */
+.button { display: inline-block; padding: 12px 24px; border-radius: 999px; background: var(--orange); color: var(--white); font-weight: bold; text-decoration: none; }
+.button:hover { background: var(--navy); color: var(--white); }
