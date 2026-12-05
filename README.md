@@ -21,7 +21,7 @@ The site is plain HTML and CSS with no build step, no framework, and no tracking
 
 ## Change the stay-in-touch form link
 
-In `index.html`, the "Stay in touch" section holds the "Sign up to stay in touch" button. Its `href` is the Google Form's short link (https://forms.gle/CBqZgq2ycDATqnUM9), the same link as the QR code on the closing slides. Paste a new link there to change it.
+In `index.html`, the "Stay in touch" section holds the survey sentence and, below it, the Google Form's short link (https://forms.gle/CBqZgq2ycDATqnUM9), the same link as the QR code on the closing slides. To change it, paste the new link into both the `href` and the link text.
 
 ## Change the header photos
 
