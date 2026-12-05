@@ -516,3 +516,11 @@ footer .logos .logo-cmes { height: 62px; }
 
 /* Note above the schedule */
 .sched-note { margin: -6px 0 22px; color: var(--muted); font-size: 15px; font-style: italic; }
+
+/* Reef Solutions logo */
+.hero-text > .logos { max-width: none; }
+.logos .logo-reef-solutions { height: 60px; }
+footer .logos .logo-reef-solutions { height: 52px; }
+@media (max-width: 760px) {
+  .logos .logo-reef-solutions { height: 48px; }
+}
