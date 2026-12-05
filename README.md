@@ -15,9 +15,10 @@ The site is plain HTML and CSS with no build step, no framework, and no tracking
 ## Add a speaker's photo, title, and bio
 
 1. Save the headshot as a 3:4 portrait JPEG (360 by 480 pixels) in `assets/img/`, named like `girdhar-yogi.jpg`, with the whole head in frame.
-2. In `index.html`, find the block that starts with `<!-- Speaker: Yogi Girdhar`.
+2. In `index.html`, find the speaker's block (it starts with `<!-- Speaker: ` and the speaker's name).
 3. Replace that block with a copy of a full block (for example, Matt Davies's) and paste in the photo file name, the lab link, the talk title, and the bio exactly as the speaker sent them. Bios stay folded behind the Read bio button.
 4. A new speaker also needs a line in the Speakers menu at the top of `index.html`, linking to the block's `id`.
+5. Jonathan Sauder sits last in the speaker list and the Speakers menu until he sends his headshot and bio. When his full block goes in, move it and his menu line back to the top, above Matt Davies. The schedule keeps him at 1:35 either way.
 
 ## Change the stay-in-touch form link
 
